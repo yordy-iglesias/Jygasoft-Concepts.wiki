@@ -1,4 +1,4 @@
-# Etiqueta Tachis Estructura Codigo de Barra
+# Etiqueta Tachis Estructura Código de Barra
 Ejemplo de lectura Código de barra 01704118210S9
  
 Posición 1 a 5 Código de Proveedor para Nissan: 01704
