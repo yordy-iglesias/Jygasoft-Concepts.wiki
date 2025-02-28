@@ -7,5 +7,20 @@ Ejemplo:
 * AREA-PRIMARY-SUPPLY
 * AREA CONSOLE IAC
 
-**# Estaciones**
+**Estaciones**
+
 Área de trabajo del operador.
+
+**Tipos de estaciones**
+
+* Run Rabbit System.
+
+* Pre Picking.
+
+* Sub Assy Área.
+
+* Lotified Range Picking.
+
+* Spider Picking.
+
+* Primary Supply.
