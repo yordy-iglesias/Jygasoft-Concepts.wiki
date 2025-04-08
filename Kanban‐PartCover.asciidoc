@@ -1,6 +1,7 @@
 **Part Cover**
 
 Partes de cobertura que se procesan bajo demanda.Estas deben ser pintadas antes de ser incorporadas a la línea.Cada part cover tiene:
+
 * **Número de parte Virgen**:Número de parte antes de ser pintado.
 * **Número de parte Pintada**:Número de parte despues de ser pintado.
 * **Especificación**:Contiene la especificación del part cover.
@@ -49,5 +50,14 @@ Representa los reportes de coberturas,estos se generan manuales o por un servici
 * **Released**:Indica los bastidores del item fueron revisados.
 * **Stored**:Indica los bastidores del item fueron almacenados.
 
+**Report Cover Items Frames**
 
+* **Order**:Indica el orden en que el bastidor se empezó a pintar.
+* **Painting Date**:Indica el momento en el que el bastidor se empezó a pintar.
+* **Review Date**:Indica el momento en el que el bastidor se empezó a revisar.
+* **Damage Quantity**:Cantidad de apartadas por bastidor.
+
+**Report Cover Items Scrap**:
+Cantidad de cover scrapeados según las razon de escrapeo por report cover item.
+ 
 
