@@ -9,7 +9,6 @@ Partes de cobertura que se procesan bajo demanda.Estas deben ser pintadas antes 
 * **Position Ubication**:Posición donde debe alamcenarse la parte.
  
 **Part Cover Especification**
- 
 La especificación contiene:
   * Modelo de la unidad.
   * Color de la unidad.
