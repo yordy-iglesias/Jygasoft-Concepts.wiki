@@ -10,7 +10,7 @@
 
 ***
 Tipos de Sequencia
-* **Reprogramadas**: Son unidades que por algún problema se reprograman tienen el mismo VIN, diferente secuencia planeada misma secuencia trim. En este caso el sistema debe considerarla como una nueva secuencia y explosionar todo nuevamente para que se muestre nuevamente en cada estación, en el caso de impresion se vuelve a imprimir.
-* **Recicladas**: Son unidades que se hacen scrap por lo que se vuelven a hacer de cero con mismo VIN diferente secuencia planeada diferente secuencia trim. En este caso el sistema debe considerarla como una nueva secuencia y explosionar todo nuevamente para que se muestre nuevamente en cada estacion, en el caso de impresion se vuelve a imprimirñ
-* **Recirculadas**: Son unidades que se sacan de linea de produccion y luego se vuelven a meter tiene mismo VIN mismo planeada diferente secuencia trim. En este caso no se considera la misma secuencia y solo se actualiza el dato del numero de la secuencia y el orden en que se muestra en la estacion, no se vuelve a imprimir   No se hace mas nada.
-* **Resecuenciada**
+* **Reprogramadas-Recirculada**: Son unidades que por algún problema se reprograman tienen el mismo VIN, diferente secuencia planeada misma secuencia trim. En este caso el sistema debe considerarla como una nueva secuencia y explosionar todo nuevamente para que se muestre nuevamente en cada estación, en el caso de impresión se vuelve a imprimir.
+* **Reenivio**: Son unidades que por algún problema se reprograman tienen el mismo VIN, diferente secuencia planeada misma secuencia trim. En este caso el sistema debe considerarla como una nueva secuencia y explosionar todo nuevamente para que se muestre nuevamente en cada estación, en el caso de impresion se vuelve a imprimir.
+* **Recicladas**: Son unidades que se hacen scrap por lo que se vuelven a hacer de cero con mismo VIN diferente secuencia planeada diferente secuencia trim. En este caso el sistema debe considerarla como una nueva secuencia y explosionar todo nuevamente para que se muestre nuevamente en cada estacion, en el caso de impresion se vuelve a imprimir
+* **Resecuenciada**:Unidades que se planifcaron producir en un momento y se producen en tiempo después.
