@@ -56,3 +56,6 @@ SequenceNumber:
 * **Resecuenciada**:Unidades que se planifcaron producir en un momento y se producen en tiempo después.
 * **Dummy**:
 
+# Bloques de Secuencias
+Agrupan las secuencias según el achievment.Contiene el número de secuencia de inicio,el número de secuencia del fin,el número de secuencia real(sequence number de la secuencia anterior a la que arribó) y el achievment.
+
