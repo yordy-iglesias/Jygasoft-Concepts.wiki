@@ -1,4 +1,4 @@
-Son los puntos por donde van pasando las sequencias.Puenden ser de origen y pueden ser de destinos.
+Son los puntos por donde van pasando las sequencias.
 
 # Tipos
 * Origen
@@ -12,4 +12,7 @@ Son los puntos por donde van pasando las sequencias.Puenden ser de origen y pued
 * Daily
 * RangeEnd
 
-# Especification
+# Funciones 
+* Especificación
+* Actual Schedule.
+* Broker
