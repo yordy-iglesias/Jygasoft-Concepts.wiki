@@ -17,20 +17,35 @@ VIN= ChassisType + ChassisNumber.
 Tiene una longitud de 18 caracteres.
 
 EIM=EndItemPrefix+EndItemBase+EndItemSuffix
+
 Sufix:
+
 Destination:
+
 Prefix:
+
 Base:
+
 IntColor:
+
 ExtColor:
+
 ModelYear:
+
 DoukiNumber:
+
 TrimSeq:
+
 Chassis Number:
+
 Chassis Number2:
+
 Chassis Type:
+
 CarSeries:
+
 PDSN:
+
 SequenceNumber:
 
 
