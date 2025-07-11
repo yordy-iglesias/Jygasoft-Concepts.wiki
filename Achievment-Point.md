@@ -8,7 +8,7 @@ Son los puntos por donde van pasando las sequencias.
 * Servidor
 * Cliente
 
-# Rest Modes
+# Reset Modes
 * Daily
 * RangeEnd
 
