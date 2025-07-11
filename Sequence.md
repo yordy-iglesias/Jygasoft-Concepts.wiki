@@ -54,6 +54,5 @@ SequenceNumber:
 * **Reenivio**: Son unidades que por algún problema se reprograman tienen el mismo VIN, diferente secuencia planeada misma secuencia trim. En este caso el sistema debe considerarla como una nueva secuencia y explosionar todo nuevamente para que se muestre nuevamente en cada estación, en el caso de impresion se vuelve a imprimir.
 * **Recicladas**: Son unidades que se hacen scrap por lo que se vuelven a hacer de cero con mismo VIN diferente secuencia planeada diferente secuencia trim. En este caso el sistema debe considerarla como una nueva secuencia y explosionar todo nuevamente para que se muestre nuevamente en cada estacion, en el caso de impresion se vuelve a imprimir
 * **Resecuenciada**:Unidades que se planifcaron producir en un momento y se producen en tiempo después.
-* **Dummy**:Unidades que se planifcaron producir en un momento y se producen en tiempo después.
-
+* **Dummy**:
 
