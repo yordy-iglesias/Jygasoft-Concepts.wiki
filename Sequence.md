@@ -16,5 +16,9 @@
 * **Resecuenciada**:Unidades que se planifcaron producir en un momento y se producen en tiempo después.
 
 # Sequence Properties
-VIN= ChassisType + ChassisNumber
+## VIN de Sequencia
+VIN= ChassisType + ChassisNumber.
+## EIM
+Tiene una longitud de 18 caracteres.
+EIM=EndItemPrefix+EndItemBase+EndItemSuffix
 
