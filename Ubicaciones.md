@@ -25,6 +25,6 @@ Ejemplo:
 
 * Primary Supply.
 
-*Qar
+* Qar
 
-*VIN
+* VIN
