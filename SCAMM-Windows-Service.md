@@ -7,3 +7,5 @@ Flujos
 * Ghost Plc:Se encarga del manejo de la lógica de los ghost plc.
 
    **Ghost PLC**: Un PLC virtual que emula el comportamiento de un PLC real para pruebas sin riesgo sobre la planta.
+
+* Plc Flow: 
