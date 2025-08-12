@@ -1,17 +1,17 @@
 # Titán
 
 # PLC
-Se encarga de la comunicación de los plcs y las lámparas en las estaciones SCAMM.
+Se encarga de la comunicación de los plcs y las lámparas en las estaciones SCAMM.Recibe una mensaje en dependencia del flujo es que se ejecuta.
 
 Flujos
-* Ghost Plc:Se encarga del manejo de la lógica de los ghost plc.
+* Ghost Plc:Se encarga del manejo de la lógica de los ghost plc.Verifica si la parte fue escaneada,actualiza las lámparas,envia señal por signal r a sus clientes y al mirror.
 
    **Ghost PLC**: Un PLC virtual que emula el comportamiento de un PLC real para pruebas sin riesgo sobre la planta.
 
-* Plc Flow: 
+* Plc Flow: Verifica si la parte fue escaneada,se comunica con el servicio de device para el caso de que el mirror tenga configurarada una GoodConfirm,manda mensajes a sus destinos.
 
-* Plc Flow VIN: 
+* Plc Flow VIN:  Verifica si la parte fue escaneada,manda mensajes a sus destinos.
 
-* Plc Shooter Flow: 
+* Plc Shooter Flow:  Verifica si la parte fue escaneada,manda mensajes a sus destinos.
 
 * Plc Flow: 
