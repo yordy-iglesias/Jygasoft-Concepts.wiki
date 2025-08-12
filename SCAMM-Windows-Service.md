@@ -1,4 +1,4 @@
 # Titán
 
 # PLC
-[PLC](url)
+Tipos PLC
