@@ -21,7 +21,7 @@ Se encarga de la comunicación de los plcs y las lámparas en las estaciones SCA
 
 
 ** Estrategia de comunicación “Ping-Pong”**
-* ****PING ****:Mensaje o señal que inicia uno de los lados.
+* **PING **:Mensaje o señal que inicia uno de los lados.
 * **PONG **:Respuesta que confirma que el mensaje fue recibido y procesado.
 El ciclo se repite para mantener viva la comunicación, verificar que el enlace sigue activo o medir latencia.
 
