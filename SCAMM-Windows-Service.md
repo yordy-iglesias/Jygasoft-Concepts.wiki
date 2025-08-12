@@ -15,7 +15,7 @@ Se encarga de la comunicación de los plcs y las lámparas en las estaciones SCA
 * Plc Shooter Flow:  Verifica si la parte fue escaneada,manda mensajes a sus destinos.
 
 **Destinos**
-* DestinationClient:Recibe el mensaje del servicio plc y manda a apagar las lámparas.
-* DestinationPTLClient:Recibe el mensaje del servicio plc y manda a activar la lámpara que le corresponde a esa parte.
-* DestinationPTLClient:Recibe el mensaje del servicio plc y manda a apagar las lámparas.
+* **DestinationClient**:Recibe el mensaje del servicio plc y manda a apagar las lámparas.
+* **DestinationPTLClient**:Recibe el mensaje del servicio plc y manda a activar la lámpara que le corresponde a esa parte.
+* **DestinationPTLClient**:Recibe el mensaje del servicio plc y manda a apagar las lámparas.
 
