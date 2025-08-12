@@ -60,6 +60,7 @@ SequenceNumber:
 Agrupan las secuencias según el achievment.Contiene el número de secuencia de inicio,el número de secuencia del fin,el número de secuencia real(sequence number de la secuencia anterior a la que arribó) y el achievment.
 
 # Buffers de Secuencias
+Son las partes que se explosionan para las estaciones.
 
 ## Buffer Status
 * Pending.
