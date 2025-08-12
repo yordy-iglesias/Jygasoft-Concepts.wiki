@@ -11,7 +11,7 @@ Ejemplo:
 
 Área de trabajo del operador.
 
-**Tipos de estaciones**
+**Tipos de Abastos estaciones**
 
 * Run Rabbit System.
 
@@ -24,3 +24,7 @@ Ejemplo:
 * Spider Picking.
 
 * Primary Supply.
+
+*Qar
+
+*VIN
