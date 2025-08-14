@@ -4,20 +4,24 @@
 Se encarga de la comunicación de los plcs y las lámparas en las estaciones SCAMM.Recibe una mensaje en dependencia del flujo es que se ejecuta.
 
 **Flujos**
-* Ghost Plc:Se encarga del manejo de la lógica de los ghost plc.Verifica si la parte fue escaneada,actualiza las lámparas,envia señal por signal r a sus clientes y al mirror.
+Los flujos se conforman según el tipo de abasto secundario de la estación y en algunos casos el status del plc
+* Ghost Plc:Se encarga del manejo de la lógica de los ghost plc.Verifica si la parte fue escaneada,actualiza las lámparas,envia señal por signal r a sus clientes y al mirror.Este flujo ocurre cuando el status del plc es Ghost.
 
    **Ghost PLC**: Un PLC virtual que emula el comportamiento de un PLC real para pruebas sin riesgo sobre la planta.
 
-* Plc Flow: Verifica si la parte fue escaneada,se comunica con el servicio de device para el caso de que el mirror tenga configurarada una GoodConfirm,manda mensajes a sus destinos.
+* Plc Flow: Verifica si la parte fue escaneada,se comunica con el servicio de device para el caso de que el mirror tenga configurarada una GoodConfirm,manda mensajes a sus destinos.Flujo por defecto del sistema.
 
-* Plc Flow VIN:  Verifica si la parte fue escaneada,manda mensajes a sus destinos.
+* Plc Flow VIN:  Verifica si la parte fue escaneada,manda mensajes a sus destinos.Este flujo ocurre cuando el abasto secundario de la estación es Vin_Service.
 
-* Plc Shooter Flow:  Verifica si la parte fue escaneada,manda mensajes a sus destinos.
+* Plc Shooter Flow:  Verifica si la parte fue escaneada,manda mensajes a sus destinos.Este flujo ocurre cuando el abasto secundario de la estación es Qar_Service.
 
 **Destinos**
 * **DestinationClient**:Recibe el mensaje del servicio plc y manda a apagar las lámparas.
 * **DestinationPTLClient**:Recibe el mensaje del servicio plc y manda a activar la lámpara que le corresponde a esa parte.
 * **DestinationPTLClient**:Recibe el mensaje del servicio plc y manda a apagar las lámparas.
+
+**PlcResponse**
+Recibe una trama  en byte del plc la cual tiene un codigo y en dependencia de ese code se ejecutan acciones.
 
 
 **Estrategia de comunicación Ping-Pong**
