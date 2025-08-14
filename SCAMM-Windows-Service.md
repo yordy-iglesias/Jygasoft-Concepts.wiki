@@ -15,6 +15,8 @@ Los flujos se conforman según el tipo de abasto secundario de la estación y en
 
 * Plc Shooter Flow:  Verifica si la parte fue escaneada,manda mensajes a sus destinos.Este flujo ocurre cuando el abasto secundario de la estación es Qar_Service.
 
+* PTL Flow:  Verifica si la parte fue escaneada,manda mensajes a sus destinos.Este flujo ocurre cuando el abasto secundario de la estación es Primary_Supply.
+
 **Destinos**
 * **DestinationClient**:Recibe el mensaje del servicio plc y manda a apagar las lámparas.
 * **DestinationPTLClient**:Recibe el mensaje del servicio plc y manda a activar la lámpara que le corresponde a esa parte.
