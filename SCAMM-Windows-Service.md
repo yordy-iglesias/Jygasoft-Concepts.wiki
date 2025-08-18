@@ -1,5 +1,6 @@
 # Titán
 Es el punto de enlace.Levanta un flujo por cada achievment de origen que este en Status conected y no este eliminado.En cada flujo se conecta al achievment.Existen dos tipos de comunicsación:
+
 * Comununicacíon Server:
 Se realizan varias subscripciones:
    **ClientConnected**:Este evento ocurre cuando un cliente se conecta al achievment.
