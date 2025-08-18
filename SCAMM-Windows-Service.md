@@ -11,6 +11,8 @@ Se realizan varias subscripciones:
 
 **SetSequenceReceivedProperty**:Basado en las propiedades de SequenceReceived busca sus respectivos valores en el mensaje que llega.
 
+ **ProcessValueReceived**: Convierte la sequencia recibida y la clasifica en los tipos de sequencias exitentes.Además da la respueta a COCOS si el si la secuencia recibida es correcta,envia a sus destinos la secuencia en caso de estar correcta.
+
 # PLC
 Se encarga de la comunicación de los plcs y las lámparas en las estaciones SCAMM.Recibe una mensaje en dependencia del flujo es que se ejecuta.
 
