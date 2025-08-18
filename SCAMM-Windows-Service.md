@@ -3,9 +3,9 @@ Es el punto de enlace.Levanta un flujo por cada achievment de origen que esté e
 
 **Comununicacíon Server**:
 Se realizan varias subscripciones:
-   **ClientConnected**: Este evento ocurre cuando un cliente se conecta al achievment.
-   **ClientConnected**: Este evento ocurre cuando un cliente se desconecta al achievment.
-   **DataReceived**: Este evento ocurre cuando se envia un dato.
+   * **ClientConnected**: Este evento ocurre cuando un cliente se conecta al achievment.
+   * **ClientConnected**: Este evento ocurre cuando un cliente se desconecta al achievment.
+   * **DataReceived**: Este evento ocurre cuando se envia un dato.
 
 
 
