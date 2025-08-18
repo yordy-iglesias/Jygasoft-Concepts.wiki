@@ -6,11 +6,7 @@ Se realizan varias subscripciones:
    * **ClientConnected**: Este evento ocurre cuando un cliente se conecta al achievment.
    * **ClientConnected**: Este evento ocurre cuando un cliente se desconecta al achievment.
    * **DataReceived**: Este evento ocurre cuando se envia un dato.
-
-
-
-
-## ProcessInputMessageAsync:En caso de que reciba una sequencia vacía envia un Mensaje de incorrecto.Sino parsea la sequencia acorde al layout trigger point del achievement origin.
+> ProcessInputMessageAsync:En caso de que reciba una sequencia vacía envia un Mensaje de incorrecto.Sino parsea la sequencia acorde al layout trigger point del achievement origin.
 
 ##SetSequenceReceivedProperty:Basado en las propiedades de SequenceReceived busca sus respectivos valores en el mensaje que llega.
 
