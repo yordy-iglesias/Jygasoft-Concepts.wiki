@@ -47,11 +47,17 @@ El ciclo se repite para mantener viva la comunicación, verificar que el enlace 
 
 # CertLabel Manual Elementos
 **FixedCodeFileType**:Especifica el tipo de fichero.
+
 **Fixed Codes**:
+
 **Fixed Codes Value**:
+
 **Fixed Codes Replace**:
+
 **Fixed Codes Files**:
+
 **Fixed Codes Achievement Point Confirm**:
+
 **Fixed Codes Files Achievement**:
 
 
