@@ -45,5 +45,14 @@ Recibe una trama  en byte del plc la cual tiene un codigo y en dependencia de es
 El ciclo se repite para mantener viva la comunicación, verificar que el enlace sigue activo o medir latencia.
 
 
+# CertLabel Manual Elementos
+**FixedCodeFileType**:Especifica el tipo de fichero.
+**Fixed Codes**:
+**Fixed Codes Value**:
+**Fixed Codes Replace**:
+**Fixed Codes Files**:
+**Fixed Codes Achievement Point Confirm**:
+**Fixed Codes Files Achievement**:
+
 
 
