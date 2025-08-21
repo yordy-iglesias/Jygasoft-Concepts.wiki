@@ -19,7 +19,7 @@ Se realizan varias subscripciones:
       Por tanto se considera como que no existe (Es una secuencia recirculada, se debe tratar como nueva).
       Esto ocurre cuando se está probando un nuevo modelo: se construye, se despieza y se vuelve a construir
 * **SequenceExistNotAchiev**:No existe sequencia en el achievment
-* **SequenceAndAchievExist **= 3,
+* ****SequenceAndAchievExist ****= 3,
 * **SequenceDummy**:VIN vacio,IdSequence=0.
 * **SequenceReprogrammed**:Cuando no cumple con los criterios de recirculada por Sequencia Planeada,
 * ****SequenceRecycled****: Ocurre cuando no cumple con los parámentros de recirculación.
