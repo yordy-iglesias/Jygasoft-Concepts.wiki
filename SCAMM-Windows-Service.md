@@ -20,7 +20,7 @@ Se realizan varias subscripciones:
       Esto ocurre cuando se está probando un nuevo modelo: se construye, se despieza y se vuelve a construir
 * **SequenceExistNotAchiev**:No existe sequencia en el achievment
 * ****SequenceAndAchievExist ****= 3,
-* **SequenceDummy**:VIN vacio,IdSequence=0.
+* ****SequenceDummy****:VIN vacio,IdSequence=0.
 * **SequenceReprogrammed**:Cuando no cumple con los criterios de recirculada por Sequencia Planeada,
 * ****SequenceRecycled****: Ocurre cuando no cumple con los parámentros de recirculación.
 
