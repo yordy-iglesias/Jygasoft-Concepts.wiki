@@ -19,10 +19,10 @@ Se realizan varias subscripciones:
       Por tanto se considera como que no existe (Es una secuencia recirculada, se debe tratar como nueva).
       Esto ocurre cuando se está probando un nuevo modelo: se construye, se despieza y se vuelve a construir
 * **SequenceExistNotAchiev**:No existe sequencia en el achievment
-* ****SequenceAndAchievExist ****= 3,
-* ****SequenceDummy****:VIN vacio,IdSequence=0.
+* **SequenceAndAchievExist**,
+* **SequenceDummy**:VIN vacio,IdSequence=0.
 * **SequenceReprogrammed**:Cuando no cumple con los criterios de recirculada por Sequencia Planeada,
-* ****SequenceRecycled****: Ocurre cuando no cumple con los parámentros de recirculación.
+* **SequenceRecycled**: Ocurre cuando no cumple con los parámentros de recirculación.
 
 # PLC
 Se encarga de la comunicación de los plcs y las lámparas en las estaciones SCAMM.Recibe una mensaje en dependencia del flujo es que se ejecuta.
