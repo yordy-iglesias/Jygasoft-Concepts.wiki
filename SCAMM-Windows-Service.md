@@ -14,15 +14,15 @@ Se realizan varias subscripciones:
  **ProcessValueReceived**: Convierte la sequencia recibida y la clasifica en los tipos de sequencias exitentes.Además da la respueta a COCOS si  la secuencia recibida es correcta,envia a sus destinos la secuencia en caso de estar correcta.
 
 **Exist Sequence**
-* **SequenceNotExist**:No existe sequencia con ese VIN para ese achievement.
+* **SequenceNotExist**: No existe sequencia con ese VIN para ese achievement.
       También ocurre cuando han pasado más de X horas o la diferencia de secuencias es mayor a Y, es recirculada.
       Por tanto se considera como que no existe (Es una secuencia recirculada, se debe tratar como nueva).
       Esto ocurre cuando se está probando un nuevo modelo: se construye, se despieza y se vuelve a construir
-* SequenceExistNotAchiev = 2,
-* SequenceAndAchievExist = 3,
-* SequenceDummy:VIN vacio,IdSequence=0.
-* SequenceReprogrammed = 5,
-* SequenceRecycled = 6
+* **SequenceExistNotAchiev**:No existe sequencia en el achievment
+* **SequenceAndAchievExist **= 3,
+* **SequenceDummy**:VIN vacio,IdSequence=0.
+* **SequenceReprogrammed**:Cuando no cumple con los criterios de recirculada por Sequencia Planeada,
+* ****SequenceRecycled****: Ocurre cuando no cumple con los parámentros de recirculación.
 
 # PLC
 Se encarga de la comunicación de los plcs y las lámparas en las estaciones SCAMM.Recibe una mensaje en dependencia del flujo es que se ejecuta.
