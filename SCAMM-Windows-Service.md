@@ -13,6 +13,14 @@ Se realizan varias subscripciones:
 
  **ProcessValueReceived**: Convierte la sequencia recibida y la clasifica en los tipos de sequencias exitentes.Además da la respueta a COCOS si  la secuencia recibida es correcta,envia a sus destinos la secuencia en caso de estar correcta.
 
+** Exist Sequence **
+* SequenceNotExist = 1,
+* SequenceExistNotAchiev = 2,
+* SequenceAndAchievExist = 3,
+* SequenceDummy = 4,
+* SequenceReprogrammed = 5,
+* SequenceRecycled = 6
+
 # PLC
 Se encarga de la comunicación de los plcs y las lámparas en las estaciones SCAMM.Recibe una mensaje en dependencia del flujo es que se ejecuta.
 
