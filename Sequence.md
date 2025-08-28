@@ -46,7 +46,8 @@ CarSeries:
 
 PDSN:
 
-SequenceNumber:
+SequenceNumber:[10001-19999]
+PlannedSequenceNumber:[0001-9999]
 
 
 # Tipos de Sequencia
