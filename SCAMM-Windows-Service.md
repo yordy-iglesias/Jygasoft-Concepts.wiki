@@ -75,6 +75,7 @@ El ciclo se repite para mantener viva la comunicación, verificar que el enlace 
 Servicio que se encarga de los códigos de los clientes previamente configurados.
 **Flujos**
 **Secuencia Dummy**: No actualiza los códigos del cliente.
+
 **Codes to Update**: Obtiene todos los códigos del achievment por el cual paso la secuencia.
    *  Caso SequenceAndAchievExist Achievment de especificación:
        1. Filtra de esos código cuales hay que actualizar (codesUpdate).
