@@ -6,8 +6,8 @@
 **Snp**:Indica el númnero de secuencias.
 **Tipo de avance**
   * BySequence.
-   *ByGroup.
-   *ByPage.
+  * ByGroup.
+  * ByPage.
 
 # **Codigos de Cliente**
 Códigos que se van a visualizar en el cliente.
