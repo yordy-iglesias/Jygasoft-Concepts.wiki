@@ -74,4 +74,15 @@ El ciclo se repite para mantener viva la comunicación, verificar que el enlace 
 # Client Codes
 Servicio que se encarga de los códigos de los clientes previamente configurados.
 **Flujos**
+**Secuencia Dummy**:No actualiza los códigos del cliente.
+**Codes to Update**:Obtiene todos los códigos del achievment por el cual paso la secuencia.
+   *  Caso SequenceAndAchievExist Achievment de especificación:
+       1. Filtra de esos código cuales hay que actualizar (codesUpdate).
+       2. Obtiene por el id de la secuencia los code values (codeValues).
+       3. Extrae los codeValue que  ya no estan sus code y se van a eliminar (codeValueDelete). 
+       4. Obtiene los Codes que no estan sus codeValue y se van a agregar (codeCreate).
+       5. Obtiene los codeValueUpdates de los códigos que requieren actualización (codeValuesUpdate).
+Según el id de code del codeValueUpdate que requiere actualizacion se corta el valor en la cadena.
+Procesa client code buffers
+
 
