@@ -5,7 +5,7 @@ Representa determinado atributo de la secuencia,indica que longitud tiene,donde 
 Representan los valores que tiene determinado código,para determinada sequencia en determinado achievment.
 
 
-# **Códigos**
+# **Cliente**
 # **Tipos de Cliente**
      * Standard
      * Printer
