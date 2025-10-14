@@ -12,7 +12,8 @@ Representan los valores que tiene determinado código,para determinada sequencia
       * Pokayoke:Son los plc.
       * Device:
 
-**Snp**:Indica el número de secuencias,por la que se va a ir avanzando.
+**Snp**:Indica el número de secuencias,por la que se va a ir avanzando.En caso de que la estación opere en modo reversa,indica el número de secuencias que tienen que invertir para que cada parte se corresponda con la secuencia.
+
 **Layout**:Representa la pantalla donde se visualizarán los códigos de ese cliente.
 **Tipo de avance**
   * BySequence.
