@@ -7,10 +7,10 @@ Representan los valores que tiene determinado código,para determinada sequencia
 
 # **Cliente**
 # **Tipos de Cliente**
-     * Standard:Estación normal.
-     * Printer:Recibe la secuencia a medida que va avanzando la producción.
-     * Pokayoke:Son los plc.
-     * Device:
+      * Standard:Estación normal.
+      * Printer:Recibe la secuencia a medida que va avanzando la producción.
+      * Pokayoke:Son los plc.
+      * Device:
 
 **Snp**:Indica el número de secuencias,por la que se va a ir avanzando.
 **Layout**:Representa la pantalla donde se visualizarán los códigos de ese cliente.
