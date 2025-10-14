@@ -7,19 +7,19 @@ Representan los valores que tiene determinado código,para determinada sequencia
 
 # **Cliente**
 # **Tipos de Cliente**
-     * Standard
-     * Printer
-     * Pokayoke
-     * Device
+     * Standard:Estación normal.
+     * Printer:Recibe la secuencia a medida que va avanzando la producción.
+     * Pokayoke:Son los plc.
+     * Device:
 
-**Snp**:Indica el númnero de secuencias.
-**Layout**:Representa la pantalla donde se visualizaran los códigos de ese cliente.
+**Snp**:Indica el número de secuencias,por la que se va a ir avanzando.
+**Layout**:Representa la pantalla donde se visualizarán los códigos de ese cliente.
 **Tipo de avance**
   * BySequence.
   * ByGroup.
   * ByPage.
 
-# **Codigos de Cliente**
+# **Códigos de Cliente**
 Códigos que se van a visualizar en el cliente.
 
 # **Reemplazo de Códigos**
@@ -27,6 +27,10 @@ Indica que texto debe comparar de ese código y por que valor será cambiado seg
 
 # **Layout Client**
 Representan las pantallas para visualizar los code values de determinado código en un cliente.
+
+# **Broker**
+No necesariamente un cliente tiene que llevar un broker,el broker es quien reenvia la secuencia.
+
 
 
 
