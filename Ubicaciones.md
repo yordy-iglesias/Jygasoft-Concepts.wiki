@@ -28,3 +28,6 @@ Ejemplo:
 * Qar
 
 * VIN
+
+# **Estación**
+Lugar donde trabaja el operador.
