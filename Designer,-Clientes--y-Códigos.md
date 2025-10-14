@@ -1,0 +1,91 @@
+# **Códigos**
+Representa determinado atributo de la secuencia,indica que longitud tiene,donde empieza y termina.
+
+# **Codes Values**
+Representan los valores que tiene determinado código,para determinada sequencia en determinado achievment.
+
+# **Códigos de Cliente**
+Códigos que se van a visualizar en el cliente.Pueden ser del header,una parte o un código.
+
+# Tipos de confirmacion de códigos
+* None
+* OCR
+* Dispositivo:Sensor en línea de produccion que envia una señal
+* Touch:Requiere de touch en la lámpara.
+* BCR Scanner:Requiere del input para scanear.
+
+# Modo de confirmación
+* None
+* Single:Lee y confirma.
+* Múltiple: En una misma lectura puede leer muchas cosas y se confirma todo lo que se lee del QR.
+
+# Grupos de Confirmación
+Solo se muestra cuando es BCR Scanner.Es para hacer transformaciones cuando se lee del scanner
+
+
+# **Reemplazo de Códigos**
+Indica que texto debe comparar de ese código y por que valor será cambiado según su tipo de reemplazo.
+
+# Condiciones
+Indica bajo que condiciones se van a explosionar los client codes para esa estacion,por ejemplo el destino.
+
+
+# **Cliente**
+# **Tipos de Cliente**
+      * Standard:Estación normal.
+      * Printer:Recibe la secuencia a medida que va avanzando la producción.
+      * Pokayoke:Son los plc.
+      * Device:
+
+**Snp**
+Indica el número de secuencias,por la que se va a ir avanzando.En caso de que la estación opere en modo reversa,indica el número de secuencias que tienen que invertir para que cada parte se corresponda con la secuencia.
+* Par o impar:Es para la lectura de un código de barra que dice par o impar cada vez que se confirme una secuencia,el número de secuencia es que define si tienes que scanear un par o un impar.
+
+
+**Layout**:Representa la pantalla donde se visualizarán los códigos de ese cliente.
+
+**Tipo de avance**
+  * BySequence:Indica que se avanzará de secuencia en secuencia hacia delante o hacia atrás.
+  * ByGroup:Muestra la información de cada grupo e indica que el avance sería de grupos de secuencias.
+  * ByPage:Se utiliza para las tablas.
+
+# Offset
+En dependencia del tipo de avance indica cuanto se desplazará en la tabla teniendo en cuenta la secuencia confirmada.
+
+
+
+# **Layout Client**
+Representan las pantallas para visualizar los code values de determinado código en un cliente.
+
+# **Broker**
+No necesariamente un cliente tiene que llevar un broker,el broker es quien reenvia la secuencia.
+
+# Modo de confirmación
+
+   **Por Secuencia**: Va de secuencia en secuencia.
+
+   **Por Reverse Group**:Primero debe confirmar todo los elementos que pertenecen a ese reverse group y luego es que le cambia el status a confirmado.
+
+# Buffer Min
+Mínimo número de partes con los que se debe abastecer la estación. 
+
+# Color de secuencia abierta y cerrada
+Indica que color van a tener la secuencia que este en esos estatus.
+
+# Valor de secuencia vacia
+Indica que valor por defecto va a tener cuando el code value esta vacio.
+
+# Confirmaciones
+* Touch:Confirma uno solo código de la secuencia.
+* Manual:Confirma todos los códigos de la secuencia.
+
+# Autodummy
+Para brincar secuencias dummy en automático.Por defecto es en true.
+
+
+
+
+
+
+
+
