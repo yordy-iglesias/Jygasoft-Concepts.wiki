@@ -6,8 +6,9 @@ Vehículos que se producen en planta.
 
 ***
 * Header:Cabecera de la sequencia.
-* Códigos:Códigos de las partes de la secuencia.Son 2000 códigos,cada código tiene 2 caracteres.
+* Códigos:Códigos de las partes de la secuencia.Son 2000 códigos,cada código tiene 2 caracteres.Se usa como abreviatura de la parte.
 * Partes:Partes de la secuencia.Son 2000 partes.Cada parte tiene 40 caracteres 10 para la descripción y 30 para la parte.
+* Poswix:Define la posición específica de la parte.
 
 ***
 # Sequence Properties
