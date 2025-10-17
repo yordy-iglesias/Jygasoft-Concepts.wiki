@@ -83,6 +83,15 @@ Indica que valor por defecto va a tener cuando el code value esta vacio.
 Para brincar secuencias dummy en automático.Por defecto es en true.
 
 
+# Reverse Group 
+Organiza las secuencias para determinado cliente,su cantidad de elementos esta dada por el snp del Cliente al que pertence.
+
+# Reverse Group Item 
+Compone los reverse groups,los items se van agrupando según se vayan creando los grupos.El orden se le pone en dependencia del Reverse Mode Type, que puede ser ASC o Desc.
+
+# Current Sequence.
+ 
+Es la primera sequencia del primer grupo que este abierto,que no halla sido confirmada. 
 
 
 
