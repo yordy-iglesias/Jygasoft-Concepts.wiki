@@ -60,7 +60,7 @@ Representan las pantallas para visualizar los code values de determinado código
 # **Broker**
 No necesariamente un cliente tiene que llevar un broker,el broker es quien reenvia la secuencia.
 
-# Modo de confirmación
+# Modo de confirmación Cliente
 
    **Por Secuencia**: Va de secuencia en secuencia.
 
