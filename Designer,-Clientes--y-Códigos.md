@@ -10,7 +10,7 @@ Códigos que se van a visualizar en el cliente.Pueden ser del header,una parte o
 # Tipos de confirmación de códigos
 * **None**
 * **OCR**
-* **Dispositivo**:Sensor en línea de produccion que envia una señal
+* **Dispositivo**:Sensor en línea de producción que envia una señal
 * **Touch**:Requiere de touch en la lámpara.
 * **BCR Scanner**:Requiere del input para scanear.
 
@@ -27,7 +27,7 @@ Solo se muestra cuando es BCR Scanner.Es para hacer transformaciones cuando se l
 Indica que texto debe comparar de ese código y por que valor será cambiado según su tipo de reemplazo.
 
 # Condiciones
-Indica bajo que condiciones se van a explosionar los client codes para esa estacion,por ejemplo el destino.
+Indica bajo que condiciones se van a explosionar los client codes para esa estación,por ejemplo el destino.
 
 
 # **Cliente**
