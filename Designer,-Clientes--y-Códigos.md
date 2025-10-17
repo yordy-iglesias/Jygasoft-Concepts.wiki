@@ -7,12 +7,12 @@ Representan los valores que tiene determinado código,para determinada sequencia
 # **Códigos de Cliente**
 Códigos que se van a visualizar en el cliente.Pueden ser del header,una parte o un código.
 
-# Tipos de confirmacion de códigos
-* None
-* OCR
-* Dispositivo:Sensor en línea de produccion que envia una señal
-* Touch:Requiere de touch en la lámpara.
-* BCR Scanner:Requiere del input para scanear.
+# Tipos de confirmación de códigos
+* **None**
+* **OCR**
+* **Dispositivo**:Sensor en línea de produccion que envia una señal
+* **Touch**:Requiere de touch en la lámpara.
+* **BCR Scanner**:Requiere del input para scanear.
 
 # Modo de confirmación
 * None
