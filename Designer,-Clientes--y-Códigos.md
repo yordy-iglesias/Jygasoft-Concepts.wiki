@@ -7,7 +7,7 @@ Representan los valores que tiene determinado código,para determinada sequencia
 # **Códigos de Cliente**
 Códigos que se van a visualizar en el cliente.Pueden ser del header,una parte o un código.
 
-# Tipos de confirmación de códigos
+# Tipos de confirmación de códigos de cliente
 * **None**
 * **OCR**
 * **Dispositivo**:Sensor en línea de producción que envia una señal
