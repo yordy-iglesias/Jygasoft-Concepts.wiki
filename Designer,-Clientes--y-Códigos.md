@@ -24,8 +24,10 @@ Indica que texto debe comparar de ese código y por que valor será cambiado seg
 
 # Grupos de Confirmación
 Solo se muestra cuando es BCR Scanner.Es para hacer transformaciones cuando se lee del scanner.Se compone de:
+
  **Condiciones de Confirmación de Código del Cliente**
 Indica bajo que condiciones sera confirmado determinado client code en un cliente.
+
  **Confirmación de Código del Cliente**
 Compara ya sea por lo que lea o por la logitud de lo que lea y asigna el valor configurado cuando se cumple la condición.
 
