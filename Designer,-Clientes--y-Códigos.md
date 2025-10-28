@@ -8,11 +8,11 @@ Representan los valores que tiene determinado código,para determinada sequencia
 Códigos que se van a visualizar en el cliente.Pueden ser del header,una parte o un código.
 
 # Tipos de Confirmación de Códigos de Cliente
-* **None**:No se confirma
-* **OCR**:Canner de imágenes.
-* **Dispositivo**:Sensor en línea de producción que envia una señal
-* **Touch**:Requiere de touch en la lámpara.
-* **BCR Scanner**:Scaneo de codigo de barras o codigo QR.
+* **None**: No se confirma
+* **OCR**: SCanner de imágenes.
+* **Dispositivo**: Sensor en línea de producción que envia una señal
+* **Touch**: Requiere de touch en la lámpara.
+* **BCR Scanner**: Scaneo de codigo de barras o codigo QR.
 
 # Modo de confirmación Client Code
 * None
