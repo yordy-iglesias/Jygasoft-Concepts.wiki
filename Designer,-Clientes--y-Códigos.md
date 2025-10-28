@@ -19,16 +19,17 @@ Códigos que se van a visualizar en el cliente.Pueden ser del header,una parte o
 * Single:Lee y confirma.
 * Múltiple: En una misma lectura puede leer muchas cosas y se confirma todo lo que se lee del QR.
 
-# Grupos de Confirmación
-Solo se muestra cuando es BCR Scanner.Es para hacer transformaciones cuando se lee del scanner
-
-
 # **Reemplazo de Códigos**
 Indica que texto debe comparar de ese código y por que valor será cambiado según su tipo de reemplazo.
 
-# Condiciones
-Indica bajo que condiciones se van a explosionar los client codes para esa estación,por ejemplo el destino.
+# Grupos de Confirmación
+Solo se muestra cuando es BCR Scanner.Es para hacer transformaciones cuando se lee del scanner.Se compone de:
+ **Condiciones de Confirmación de Código del Cliente**
+Indica bajo que condiciones sera confirmado determinado client code en un cliente.
+ **Confirmación de Código del Cliente**
+Compara ya sea por lo que lea o por la logitud de lo que lea y asigna el valor configurado cuando se cumple la condición.
 
+Para que un client code sea confirmado satisfactoriamente,debe cumplir con las condiciones en caso que las tenga y si tiene confirmaciones tb debe cumplir con las mismas.Sino tiene ni condiciones ni confirmaciones entonces verifica que el valor escaneado se corresponda con el code value.
 
 # **Cliente**
 # **Tipos de Cliente**
