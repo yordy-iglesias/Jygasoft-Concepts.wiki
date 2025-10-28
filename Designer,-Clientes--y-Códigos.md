@@ -35,9 +35,9 @@ Para que un client code sea confirmado satisfactoriamente,debe cumplir con las c
 
 # **Cliente**
 # **Tipos de Cliente**
-      **Standard**:Estación normal.
-      **Printer**:Recibe la secuencia a medida que va avanzando la producción.
-      **Pokayoke**:Son los plc.
+      **Standard** :Estación normal.
+      **Printer** :Recibe la secuencia a medida que va avanzando la producción.
+      **Pokayoke** :Son los plc.
       **Device**:
 
 **Snp**
