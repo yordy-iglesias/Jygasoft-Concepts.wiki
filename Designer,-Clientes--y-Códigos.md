@@ -8,7 +8,7 @@ Representan los valores que tiene determinado código,para determinada sequencia
 Códigos que se van a visualizar en el cliente.Pueden ser del header,una parte o un código.
 
 # Tipos de Confirmación de Códigos de Cliente
-* **None**:Nose confirma
+* **None**:No se confirma
 * **OCR**:Canner de imágenes.
 * **Dispositivo**:Sensor en línea de producción que envia una señal
 * **Touch**:Requiere de touch en la lámpara.
