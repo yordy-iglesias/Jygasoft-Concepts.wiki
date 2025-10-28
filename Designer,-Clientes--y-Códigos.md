@@ -14,7 +14,7 @@ Códigos que se van a visualizar en el cliente.Pueden ser del header,una parte o
 * **Touch**: Requiere de touch en la lámpara.
 * **BCR Scanner**: Scaneo de codigo de barras o codigo QR.
 
-# Modo de confirmación Client Code
+# Modo de Confirmación Client Code
 * None
 * Single:Lee y confirma.
 * Múltiple: En una misma lectura puede leer muchas cosas y se confirma todo lo que se lee del QR.
