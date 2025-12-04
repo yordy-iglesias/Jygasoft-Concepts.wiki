@@ -1,3 +1,18 @@
+# Installer Service  o Service installer
+Contiene el ip,puerto  de la  pc  donde serà instalado el servicio de windows.Tiene un dindentifier que es un nùmero que identifica al servcio.
+
+# Installer Service Type
+* AchievementPointActualSchedule.
+* Broker.
+* ServiceTitan.
+* PrinterQueue.
+* ServicePrinterManager.
+* ServicePlc.
+* Device.
+* ServiceJobber
+
+
+
 # Titán
 Es el punto de enlace.Levanta un flujo por cada achievment de origen que esté en Status conected y no esté eliminado.En cada flujo se conecta al achievment.Existen dos tipos de comunicación:
 
